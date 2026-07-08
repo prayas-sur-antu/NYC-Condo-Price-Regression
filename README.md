@@ -24,17 +24,3 @@ Removing the disguised multi-unit sales nearly doubled the R² — from about 0.
 ## Tech stack
 
 R, tidyverse (`dplyr`, `tidyr`, `ggplot2`, `purrr`, `readr`, `stringr`), `broom`, `readxl`. Written in R Markdown.
-
-## How to run
-
-1. Install packages:
-   ```r
-   install.packages(c("tidyverse", "broom", "readxl", "magrittr"))
-   ```
-2. Download the NYC rolling sales Excel files (linked in the notebook) into the working directory.
-3. Open the `.Rmd` file in RStudio and knit it, or run the chunks in order. The first chunk (data assembly) is set to `eval=FALSE`; run it once to build the combined CSV, then the rest reads from that CSV.
-
-## Notes
-
-- The property-sales data is publicly available from the NYC Department of Finance and is not stored in this repo.
-- The multi-unit-sale filter is a heuristic (same price and date across 3+ records) and isn't expected to be perfectly accurate, but it removes the clearest data-integrity problems.
