@@ -116,7 +116,7 @@ The `readr` package is loaded so that the csv file can be read into R.
 ``` r
 library(readr)
 # Read in the CSV file we generated above
-NYC_property_sales <- read_csv('C:/Users/USER/Downloads/NYC_property_sales.csv')
+NYC_property_sales <- read_csv('NYC_property_sales.csv')
 ```
 
 A first glimpse of the data reveals that there are currently over 38,000
@@ -189,14 +189,11 @@ ggplot(data = NYC_condos,
 
     ## `geom_smooth()` using formula = 'y ~ x'
 
-    ## Warning: Removed 4 rows containing non-finite outside the scale range
-    ## (`stat_smooth()`).
+    ## Warning: Removed 4 rows containing non-finite values (`stat_smooth()`).
 
-    ## Warning: Removed 4 rows containing missing values or values outside the scale range
-    ## (`geom_point()`).
+    ## Warning: Removed 4 rows containing missing values (`geom_point()`).
 
-    ## Warning: Removed 5 rows containing missing values or values outside the scale range
-    ## (`geom_smooth()`).
+    ## Warning: Removed 5 rows containing missing values (`geom_smooth()`).
 
 ![](nyc_condo_regression_files/figure-gfm/unnamed-chunk-5-1.png)<!-- -->
 
@@ -222,14 +219,11 @@ ggplot(data = NYC_condos,
 
     ## `geom_smooth()` using formula = 'y ~ x'
 
-    ## Warning: Removed 153 rows containing non-finite outside the scale range
-    ## (`stat_smooth()`).
+    ## Warning: Removed 153 rows containing non-finite values (`stat_smooth()`).
 
-    ## Warning: Removed 153 rows containing missing values or values outside the scale range
-    ## (`geom_point()`).
+    ## Warning: Removed 153 rows containing missing values (`geom_point()`).
 
-    ## Warning: Removed 8 rows containing missing values or values outside the scale range
-    ## (`geom_smooth()`).
+    ## Warning: Removed 8 rows containing missing values (`geom_smooth()`).
 
 ![](nyc_condo_regression_files/figure-gfm/unnamed-chunk-6-1.png)<!-- -->
 

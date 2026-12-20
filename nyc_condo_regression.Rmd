@@ -100,7 +100,7 @@ The `readr` package is loaded so that the csv file can be read into R.
 ```{r message=FALSE}
 library(readr)
 # Read in the CSV file we generated above
-NYC_property_sales <- read_csv('C:/Users/USER/Downloads/NYC_property_sales.csv')
+NYC_property_sales <- read_csv('NYC_property_sales.csv')
 ```
 
 A first glimpse of the data reveals that there are currently over 38,000 sale records in the dataset. 
